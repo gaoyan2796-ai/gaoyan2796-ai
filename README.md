@@ -1,16 +1,14 @@
-## Hi there 👋
+# ONE PLASTIC
 
-<!--
-**gaoyan2796-ai/gaoyan2796-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ONE PLASTIC manufactures PETG, PVC, RPET and APET plastic sheets in Changzhou, China, for thermoforming, packaging, printing and display. ISO 9001 certified.
 
-Here are some ideas to get you started:
+Founded in 2012, ONE PLASTIC operates a 10,000 m² facility with 10 extrusion & calendering lines, a capacity of 5,000 tons/month, and serves 300+ clients across 30+ countries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Certifications: ISO 9001, SGS, RoHS, REACH.
+
+## Links
+
+- Homepage: https://one-plastic.com/
+- PETG Sheet: https://one-plastic.com/petg-sheet.html
+- PVC Clear Sheet: https://one-plastic.com/pvc-clear-sheet.html
+- RPET Sheet: https://one-plastic.com/rpet-plastic-sheet.html
